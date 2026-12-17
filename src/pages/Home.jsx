@@ -44,37 +44,37 @@ export default function Home() {
             <p>NTS is an IT consulting and technology company focused on the essentials: dependable connectivity, capable equipment, and services that make work easier.</p>
           </div>
           <div className="services-grid">
-            <Link className="service-card" to="/starlink">
+            <Link className="service-card" to="/services/starlink-connectivity">
               <div className="card-top"><span className="service-icon">⌁</span><span className="card-number">01</span></div>
               <h3>Starlink &amp; Connectivity</h3>
               <p>Connectivity, installation guidance, and the equipment to get your home or organisation online.</p>
               <span className="text-link">Explore service <b>↗</b></span>
             </Link>
-            <Link className="service-card" to="/entra-id">
+            <Link className="service-card" to="/services/entra-id">
               <div className="card-top"><span className="service-icon">◈</span><span className="card-number">02</span></div>
               <h3>Microsoft Entra ID</h3>
               <p>Identity and access foundations that help people sign in securely and work with confidence.</p>
               <span className="text-link">Explore service <b>↗</b></span>
             </Link>
-            <Link className="service-card" to="/intune">
+            <Link className="service-card" to="/services/intune">
               <div className="card-top"><span className="service-icon">▣</span><span className="card-number">03</span></div>
               <h3>Microsoft Intune</h3>
               <p>A clearer approach to managing devices, apps, and configurations across your organisation.</p>
               <span className="text-link">Explore service <b>↗</b></span>
             </Link>
-            <Link className="service-card" to="/papercut">
+            <Link className="service-card" to="/services/papercut">
               <div className="card-top"><span className="service-icon">▤</span><span className="card-number">04</span></div>
               <h3>PaperCut Print Management</h3>
               <p>Bring visibility, control, and smarter workflows to workplace and school printing.</p>
               <span className="text-link">Explore service <b>↗</b></span>
             </Link>
-            <Link className="service-card" to="/datara">
+            <Link className="service-card" to="/services/datara">
               <div className="card-top"><span className="service-icon">⌘</span><span className="card-number">05</span></div>
               <h3>Datara — Data Wrangling</h3>
               <p>Clean and prepare raw datasets so they are more consistent and useful for analysis.</p>
               <span className="text-link">Explore service <b>↗</b></span>
             </Link>
-            <Link className="service-card" to="/fionaai">
+            <Link className="service-card" to="/services/fionaai">
               <div className="card-top"><span className="service-icon">✦</span><span className="card-number">06</span></div>
               <h3>FionaAi — AI Services</h3>
               <p>Explore the FionaAi product ecosystem and its confirmed AI-led use cases.</p>

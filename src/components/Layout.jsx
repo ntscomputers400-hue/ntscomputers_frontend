@@ -51,10 +51,10 @@ export default function Layout() {
           </div>
           <div>
             <p className="footer-label">Services</p>
-            <Link to="/enquiry">Starlink &amp; Connectivity</Link>
-            <Link to="/enquiry">Microsoft Entra ID</Link>
-            <Link to="/enquiry">Microsoft Intune</Link>
-            <Link to="/enquiry">PaperCut Print Management</Link>
+            <Link to="/services/starlink-connectivity">Starlink &amp; Connectivity</Link>
+            <Link to="/services/entra-id">Microsoft Entra ID</Link>
+            <Link to="/services/intune">Microsoft Intune</Link>
+            <Link to="/services/papercut">PaperCut Print Management</Link>
           </div>
           <div>
             <p className="footer-label">Talk to NTS</p>
