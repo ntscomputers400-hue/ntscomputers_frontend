@@ -1,4 +1,4 @@
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider } from './context/AuthContext.jsx';
 import { CartProvider } from './context/CartContext.jsx';
 import Layout from './components/Layout.jsx';
@@ -50,6 +50,14 @@ export default function App() {
             <Route path="/about" element={<About />} />
             <Route path="/services" element={<Services />} />
             <Route path="/services/:slug" element={<ServiceDetail />} />
+<Route path="/starlink" element={<Navigate to="/services/starlink-connectivity" replace />} />
+<Route path="/solar" element={<Navigate to="/services/solar-installation" replace />} />
+<Route path="/entra-id" element={<Navigate to="/services/entra-id" replace />} />
+<Route path="/intune" element={<Navigate to="/services/intune" replace />} />
+<Route path="/papercut" element={<Navigate to="/services/papercut" replace />} />
+<Route path="/datara" element={<Navigate to="/services/datara" replace />} />
+<Route path="/fionaai" element={<Navigate to="/services/fionaai" replace />} />
+<Route path="/equipment" element={<Navigate to="/services/equipment" replace />} />
             <Route path="/products" element={<Products />} />
             <Route path="/products/:id" element={<ProductDetail />} />
             <Route path="/enquiry" element={<Enquiry />} />
