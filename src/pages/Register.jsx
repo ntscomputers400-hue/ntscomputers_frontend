@@ -25,18 +25,35 @@ export default function Register() {
   };
 
   return (
-    <div className="container page narrow">
-      <h1>Create account</h1>
-      <form className="form card" onSubmit={submit}>
-        <label>Full name<input value={form.full_name} onChange={set('full_name')} required /></label>
-        <label>Email<input type="email" value={form.email} onChange={set('email')} required /></label>
-        <label>Phone<input value={form.phone} onChange={set('phone')} /></label>
-        <label>Password<input type="password" value={form.password} onChange={set('password')} required minLength={8} /></label>
-        {error ? <p className="error">{error}</p> : null}
-        {notice ? <p className="success">{notice}</p> : null}
-        <button type="submit" className="btn">Create account</button>
-      </form>
-      <p className="muted">Already have an account? <Link to="/login">Sign in</Link></p>
-    </div>
+    <>
+      <section className="page-hero">
+        <div className="container">
+          <p className="eyebrow">NTS ACCOUNTS</p>
+          <h1>Create account.</h1>
+        </div>
+      </section>
+      <section className="section">
+        <div className="container contact-grid">
+          <div className="contact-details">
+            <div className="section-title">
+              <p className="eyebrow">GET STARTED</p>
+              <h2>Join NTS.</h2>
+              <p>Create an account to place orders, track equipment and reach our team.</p>
+            </div>
+            <div className="contact-item"><span>Questions?</span><a href="mailto:ntscomputers400@gmail.com">ntscomputers400@gmail.com</a></div>
+          </div>
+          <form className="contact-form" onSubmit={submit}>
+            <label>Full name<input value={form.full_name} onChange={set('full_name')} required /></label>
+            <label>Email<input type="email" value={form.email} onChange={set('email')} required /></label>
+            <label>Phone<input value={form.phone} onChange={set('phone')} /></label>
+            <label>Password<input type="password" value={form.password} onChange={set('password')} required minLength={8} /></label>
+            {error ? <p className="error">{error}</p> : null}
+            {notice ? <p className="success">{notice}</p> : null}
+            <button className="button button-blue" type="submit">Create account</button>
+          </form>
+        </div>
+      </section>
+      <p className="container muted">Already have an account? <Link to="/login">Sign in</Link></p>
+    </>
   );
 }

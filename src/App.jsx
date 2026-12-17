@@ -10,6 +10,7 @@ import ProductDetail from './pages/ProductDetail.jsx';
 import Enquiry from './pages/Enquiry.jsx';
 import Login from './pages/Login.jsx';
 import Register from './pages/Register.jsx';
+import ForgotPassword from './pages/ForgotPassword.jsx';
 import Cart from './pages/Cart.jsx';
 import Checkout from './pages/Checkout.jsx';
 import PaymentCallback from './pages/PaymentCallback.jsx';
@@ -64,6 +65,7 @@ export default function App() {
             <Route path="/contact" element={<Contact />} />
             <Route path="/login" element={<Login />} />
             <Route path="/register" element={<Register />} />
+<Route path="/forgot-password" element={<ForgotPassword />} />
             <Route path="/cart" element={<Cart />} />
             <Route path="/payment/callback" element={<PaymentCallback />} />
 

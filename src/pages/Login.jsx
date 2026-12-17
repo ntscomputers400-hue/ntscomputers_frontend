@@ -20,15 +20,32 @@ export default function Login() {
   };
 
   return (
-    <div className="container page narrow">
-      <h1>Sign in</h1>
-      <form className="form card" onSubmit={submit}>
-        <label>Email<input type="email" value={email} onChange={(e) => setEmail(e.target.value)} required /></label>
-        <label>Password<input type="password" value={password} onChange={(e) => setPassword(e.target.value)} required /></label>
-        {error ? <p className="error">{error}</p> : null}
-        <button type="submit" className="btn">Sign in</button>
-      </form>
-      <p className="muted">No account? <Link to="/register">Create one</Link></p>
-    </div>
+    <>
+      <section className="page-hero">
+        <div className="container">
+          <p className="eyebrow">NTS ACCOUNTS</p>
+          <h1>Sign in.</h1>
+        </div>
+      </section>
+      <section className="section">
+        <div className="container contact-grid">
+          <div className="contact-details">
+            <div className="section-title">
+              <p className="eyebrow">SIGN IN</p>
+              <h2>Welcome back.</h2>
+              <p>Sign in to manage orders, products and account settings.</p>
+            </div>
+            <div className="contact-item"><span>Need help?</span><a href="mailto:ntscomputers400@gmail.com">ntscomputers400@gmail.com</a></div>
+          </div>
+          <form className="contact-form" onSubmit={submit}>
+            <label>Email<input type="email" value={email} onChange={(e) => setEmail(e.target.value)} required /></label>
+            <label>Password<input type="password" value={password} onChange={(e) => setPassword(e.target.value)} required /></label>
+            {error ? <p className="error">{error}</p> : null}
+            <button className="button button-blue" type="submit">Sign in</button>
+          </form>
+        </div>
+      </section>
+      <p className="container muted">No account? <Link to="/register">Create one</Link> · <Link to="/forgot-password">Forgot password?</Link></p>
+    </>
   );
 }
