@@ -26,7 +26,7 @@ export default function Layout() {
             {profile?.role === 'vendor' || profile?.role === 'supplier' ? <NavLink to="/vendor">Vendor</NavLink> : null}
             {profile?.role === 'investor' ? <NavLink to="/investor">Investor</NavLink> : null}
             {['staff', 'admin'].includes(profile?.role) ? <NavLink to="/admin">Admin</NavLink> : null}
-            <Link className="nav-cta" to="/enquiry">Get a quote <span>↗</span></Link>
+            <Link className="nav-cta" to="/login">Sign in <span>↗</span></Link>
           </nav>
           <button className="menu-button" aria-expanded="false" aria-label="Toggle navigation">≡</button>
         </div>
