@@ -17,7 +17,7 @@ export default function Layout() {
       <header className="site-header">
         <div className="container nav-wrap">
           <Link className="brand" to="/">
-            NTS Computers
+<img src="/nts-computers.png" alt="NTS Computers" />
           </Link>
           <nav className="desktop-nav" aria-label="Primary navigation">
             <NavLink to="/">Home</NavLink>
@@ -39,7 +39,7 @@ export default function Layout() {
       <footer className="footer">
         <div className="container footer-grid">
           <div>
-            <span className="footer-logo">NTS Computers</span>
+            <img className="footer-logo" src="/nts-computers.png" alt="NTS Computers" />
             <p className="footer-slogan">Get the net. Get it set.<br />Get the gear.</p>
           </div>
           <div>
