@@ -14,6 +14,7 @@ export default function ServiceDetail() {
           <div>
             <p className="eyebrow">SERVICE</p>
             <h1>{service.title}</h1>
+            <img src={service.slug === 'solar-installation' ? '/images/solar-installation.svg' : '/images/starlink-dish.svg'} alt={service.title} className="detail-image" />
             <p>{service.body}</p>
             <Link className="button button-red" to="/contact">Talk to NTS <span>↗</span></Link>
           </div>
